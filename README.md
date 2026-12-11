@@ -8,16 +8,16 @@ A browser-based AI workout companion that provides real-time posture tracking, r
 
 ## Key Features
 
-- **Stage 1 – Pre-Workout Setup:** Collects basic profile metrics, pain/discomfort areas, and checks camera/space readiness to generate a safe set–rep plan.
-- **Stage 2 – AI-Guided Training:** Tracks body landmarks in real time using MediaPipe Pose (BlazePose) for **Squats**, **Push-ups**, and **Jumping Jacks**. Displays a color-coded skeleton overlay, high-contrast status banner, voice cues, and an always-accessible emergency stop button.
-- **Stage 3 – Post-Session Review:** Summarizes completed repetitions, active duration, posture score, and detected form errors. Logs RPE (Rate of Perceived Exertion) and pain feedback locally to adjust future sessions.
-- **Privacy-First & Offline-Friendly:** All pose inference and session logs run locally in the browser (`localStorage`), with optional local video recording.
+\- **Stage 1 – Pre-Workout Setup:** Collects basic profile metrics, pain/discomfort areas, and checks camera/space readiness to generate a safe set–rep plan.<br>
+\- **Stage 2 – AI-Guided Training:** Tracks body landmarks in real time using MediaPipe Pose (BlazePose) for **Squats**, **Push-ups**, and **Jumping Jacks**. Displays a color-coded skeleton overlay, high-contrast status banner, voice cues, and an always-accessible emergency stop button.<br>
+\- **Stage 3 – Post-Session Review:** Summarizes completed repetitions, active duration, posture score, and detected form errors. Logs RPE (Rate of Perceived Exertion) and pain feedback locally to adjust future sessions.<br>
+\- **Privacy-First & Offline-Friendly:** All pose inference and session logs run locally in the browser (`localStorage`), with optional local video recording.
 
 ## Core Technologies
 
-- **Pose Estimation:** MediaPipe Pose (BlazePose)
-- **Web APIs:** `getUserMedia` (Camera), `SpeechSynthesis` (Voice guidance), `MediaRecorder` (Local recording), Screen Wake Lock API, `localStorage`
-- **Deployment:** Static single-page web application hosted on GitHub Pages
+\- **Pose Estimation:** MediaPipe Pose (BlazePose)<br>
+\- **Web APIs:** `getUserMedia` (Camera), `SpeechSynthesis` (Voice guidance), `MediaRecorder` (Local recording), Screen Wake Lock API, `localStorage`<br>
+\- **Deployment:** Static single-page web application hosted on GitHub Pages
 
 ## How to Use
 
@@ -50,5 +50,5 @@ Then open `http://localhost:8000` in your browser.
 
 ## Course & Team
 
-- **Course:** Introduction to Engineering (AS1001) – Ho Chi Minh City University of Technology (HCMUT – VNU-HCM)
-- **Team Members:** *Dương Hà Phương, Lữ Thị Yến Nhi, Trần Nguyễn Bảo Châu, Nguyễn Kế Huy, Nguyễn Vũ Khánh Vy*
+\- **Course:** Introduction to Engineering (AS1001) – Ho Chi Minh City University of Technology (HCMUT – VNU-HCM)<br>
+\- **Team Members:** *Dương Hà Phương, Lữ Thị Yến Nhi, Trần Nguyễn Bảo Châu, Nguyễn Kế Huy, Nguyễn Vũ Khánh Vy*
